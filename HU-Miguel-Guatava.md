@@ -1,0 +1,1 @@
+HU0001 Como cocinero necesito poder registrar cada plato elaborado para llevar el control 
