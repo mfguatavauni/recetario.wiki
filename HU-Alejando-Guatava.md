@@ -1,0 +1,1 @@
+HU001 Como cocinero debo llevar el registro de los platos elaborados
